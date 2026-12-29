@@ -1,0 +1,6 @@
+{
+  "name": "FORNO ROSSO",
+  "description": "The Art of Authentic Pizza. A contemporary Italian pizzeria featuring regional pizza styles, seasonal Italian fare, private events, reservations, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
